@@ -15,6 +15,8 @@ public class Main {
             System.out.println("2. View Students");
             System.out.println("3. Search Student");
             System.out.println("4. Exit");
+            System.out.println("5. siddiq");
+
 
             System.out.print("Enter choice: ");
             int choice = sc.nextInt();
