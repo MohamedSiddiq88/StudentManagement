@@ -4,12 +4,9 @@ import java.util.Scanner;
 public class Main {
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
         ArrayList<Student> students = new ArrayList<>();
-
         while (true) {
-
             System.out.println("\n===== STUDENT MANAGEMENT =====");
             System.out.println("1. Add Student");
             System.out.println("2. View Students");
@@ -23,6 +20,7 @@ public class Main {
 
 
 
+            System.out.println("7. PRADHEEPnboy");
             System.out.print("Enter choice: ");
             int choice = sc.nextInt();
 
